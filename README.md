@@ -2,7 +2,15 @@
 
 A mobile well-being app concept designed to help users regulate everyday stress through guided breathing, grounding exercises, mood support and small repeatable habits.
 
-The project combines product thinking, information architecture, UX writing, interface design and AI-assisted prototyping. It is a portfolio case study and an evolving prototype — not a medical product and not a replacement for therapy or professional support.
+The project combines product thinking, information architecture, UX writing, interface design and AI-assisted prototyping. It is a portfolio case study and an evolving interactive prototype — not a medical product and not a replacement for therapy or professional support.
+
+## Interactive prototype
+
+[Open the Figma Make prototype](https://www.figma.com/make/e1PG30gE8wMpQKTtE19fgz/Prototyp-odetchnij-aplikacja?t=BorZwctNs67O3jeN-1)
+
+The main portfolio flow covers:
+
+**Onboarding → Home → Breathing exercise → Completion → Habits → Progress**
 
 ## Project goal
 
@@ -96,12 +104,14 @@ Preferred activity times are grouped into continuous daily slots:
 The concept follows several deliberate UX decisions:
 
 - a smaller welcome header keeps more useful content above the fold,
-- progress metrics are compact and secondary to the main action,
-- the activity journal is separated from the home screen,
+- the main navigation focuses on Start, Breathing, Habits, Journal and Progress,
+- secondary modules are not part of the core portfolio story,
+- progress uses an empty state before the user completes activities,
 - onboarding time options use a 2×3 mobile grid and do not require scrolling,
 - the SOS exercise avoids complex counters,
 - instructions are short and focused on the next action,
-- benefits are limited to a few relevant points per exercise.
+- benefits are limited to a few relevant points per exercise,
+- safety messaging makes clear that the product does not replace medical or psychological support.
 
 ## Visual system
 
@@ -122,11 +132,14 @@ The concept follows several deliberate UX decisions:
 - UX writing and microcopy,
 - interface and visual-system decisions,
 - accessibility and cognitive-load considerations,
-- AI-assisted prototyping and iteration.
+- AI-assisted prototyping and iteration,
+- prioritisation of the portfolio-ready MVP flow.
 
-## Project status
+## Prototype status
 
-The project is currently an evolving UX/UI concept and prototype. The next documentation stage will include selected interface screens, annotated flows and a visual case study.
+Odetchnij Teraz is an evolving UX/UI concept and interactive prototype created as a portfolio project. The core flows are designed and documented, while selected secondary features remain exploratory and may be refined in future iterations.
+
+The prototype is ready to demonstrate product thinking, UX writing, interface decisions and AI-assisted prototyping. It should not be treated as a production-ready medical or therapeutic application.
 
 ## Case study
 
@@ -148,4 +161,4 @@ odetchnij-teraz/
 └── prototype/
 ```
 
-The `assets` and `prototype` sections will be added as the public documentation develops.
+Selected interface screens and portfolio visuals will be added as the public documentation develops.
