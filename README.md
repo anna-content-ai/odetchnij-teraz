@@ -1,2 +1,151 @@
-# odetchnij-teraz
-A mobile well-being app concept for guided breathing, grounding, emotional reset and habit support.
+# Odetchnij Teraz
+
+A mobile well-being app concept designed to help users regulate everyday stress through guided breathing, grounding exercises, mood support and small repeatable habits.
+
+The project combines product thinking, information architecture, UX writing, interface design and AI-assisted prototyping. It is a portfolio case study and an evolving prototype — not a medical product and not a replacement for therapy or professional support.
+
+## Project goal
+
+Many well-being tools require too much attention at the exact moment when a user has the least mental capacity. Odetchnij Teraz is designed around a simpler idea: help the user pause, choose a short activity and begin without unnecessary cognitive effort.
+
+The product aims to support:
+
+- everyday stress regulation,
+- short breathing and grounding sessions,
+- emotional reset,
+- healthy habit building,
+- mood and activity reflection,
+- visible progress without pressure.
+
+## Target users
+
+The concept is intended for people who:
+
+- feel overwhelmed, tense or mentally overloaded,
+- need short and accessible exercises,
+- prefer small steps instead of long programmes,
+- want to build supportive routines,
+- need clear instructions and a calm interface.
+
+## Core product principles
+
+- **Low cognitive load** — the main action should be easy to find and start.
+- **Small steps** — short sessions are treated as meaningful progress.
+- **Supportive language** — the interface avoids judgment, pressure and exaggerated promises.
+- **Personal choice** — users can select activities, preferred times and custom habits.
+- **Accessibility** — readable layouts, clear hierarchy and WCAG-aware contrast.
+- **Human responsibility** — the product does not diagnose, treat or replace professional care.
+
+## Key features
+
+### Guided breathing
+
+Short exercises with concise instructions, visual guidance and optional haptic cues:
+
+- **Baza Spokoju** — diaphragmatic breathing, approximately 3–5 minutes,
+- **Kwadrat Skupienia** — box breathing using a 4–4–4–4 rhythm,
+- **Naturalne Uśpienie** — 4–7–8 breathing, four cycles,
+- **SOS** — physiological sigh, three repetitions in approximately 30–45 seconds.
+
+### Grounding and emotional reset
+
+- short grounding exercises,
+- calming activity paths,
+- quick support for moments of overload,
+- clear entry points without long setup.
+
+### Habits and reminders
+
+Users can choose an activity from a list or create a custom habit with:
+
+- name,
+- frequency,
+- reminder,
+- minimum goal,
+- icon.
+
+Preferred activity times are grouped into continuous daily slots:
+
+- Rano — 06:00–10:00,
+- Przedpołudnie — 10:00–14:00,
+- Popołudnie — 14:00–18:00,
+- Wieczór — 18:00–22:00,
+- Noc — 22:00–06:00,
+- Kiedy chcę / Na żądanie.
+
+### Reflection and progress
+
+- mood check-ins,
+- activity journal,
+- progress overview,
+- habit consistency,
+- supportive feedback rather than competitive scoring.
+
+## Main user flows
+
+1. Onboarding and goal selection.
+2. Preferred activity time selection.
+3. Home screen with recommended and recent activities.
+4. Guided breathing or grounding session.
+5. Completion and gentle feedback.
+6. Activity journal and progress review.
+7. Custom habit creation and reminder setup.
+
+## UX and content decisions
+
+The concept follows several deliberate UX decisions:
+
+- a smaller welcome header keeps more useful content above the fold,
+- progress metrics are compact and secondary to the main action,
+- the activity journal is separated from the home screen,
+- onboarding time options use a 2×3 mobile grid and do not require scrolling,
+- the SOS exercise avoids complex counters,
+- instructions are short and focused on the next action,
+- benefits are limited to a few relevant points per exercise.
+
+## Visual system
+
+- **Montserrat** — body copy and interface text,
+- **Skillet Retro Serif** — headings and brand expression,
+- dark slate or green primary actions with white labels,
+- light surfaces and calm cards,
+- highlight colours used sparingly,
+- main logo with a cat and the Odetchnij wordmark,
+- compact circular cat icon for smaller placements.
+
+## My contribution
+
+- product concept,
+- user needs and feature definition,
+- information architecture,
+- onboarding and habit flows,
+- UX writing and microcopy,
+- interface and visual-system decisions,
+- accessibility and cognitive-load considerations,
+- AI-assisted prototyping and iteration.
+
+## Project status
+
+The project is currently an evolving UX/UI concept and prototype. The next documentation stage will include selected interface screens, annotated flows and a visual case study.
+
+## Case study
+
+A more detailed project breakdown is available in [docs/case-study.md](docs/case-study.md).
+
+## Planned repository structure
+
+```text
+odetchnij-teraz/
+├── README.md
+├── docs/
+│   └── case-study.md
+├── assets/
+│   ├── onboarding.png
+│   ├── home.png
+│   ├── breathing.png
+│   ├── progress.png
+│   └── habit-flow.png
+└── prototype/
+```
+
+The `assets` and `prototype` sections will be added as the public documentation develops.
