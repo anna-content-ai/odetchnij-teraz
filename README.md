@@ -2,7 +2,9 @@
 
 A mobile well-being app concept designed to help users regulate everyday stress through guided breathing, grounding exercises, mood support and small repeatable habits.
 
-The project combines product thinking, information architecture, UX writing, interface design and AI-assisted prototyping. It is a portfolio case study and an evolving interactive prototype — not a medical product and not a replacement for therapy or professional support.
+The project was created as part of a team assignment during the postgraduate programme **Artificial Intelligence and Automation in Marketing** at the **SGH Warsaw School of Economics**.
+
+It combines product thinking, information architecture, UX writing, interface design and AI-assisted prototyping. It is an educational portfolio case study and an evolving interactive prototype — not a medical product and not a replacement for therapy or professional support.
 
 ## Interactive prototype
 
@@ -123,23 +125,32 @@ The concept follows several deliberate UX decisions:
 - main logo with a cat and the Odetchnij wordmark,
 - compact circular cat icon for smaller placements.
 
-## My contribution
+## My role in the team
 
-- product concept,
-- user needs and feature definition,
-- information architecture,
-- onboarding and habit flows,
-- UX writing and microcopy,
-- interface and visual-system decisions,
-- accessibility and cognitive-load considerations,
-- AI-assisted prototyping and iteration,
-- prioritisation of the portfolio-ready MVP flow.
+My main responsibility was designing and refining the application interfaces through **AI-assisted vibe coding in Figma Make**.
+
+My contribution included:
+
+- translating the team concept into interactive interface flows,
+- designing onboarding, navigation, breathing, habit, journal and progress screens,
+- applying information-architecture principles and clear interaction hierarchy,
+- using Nielsen’s usability heuristics to review and improve navigation, feedback, consistency and error prevention,
+- reducing cognitive load through shorter instructions, limited choices and clearer next actions,
+- creating and refining UX writing and microcopy,
+- improving accessibility through readable hierarchy, touch-target awareness, semantic colour use and WCAG-conscious contrast,
+- defining consistent active, selected, completed, empty and disabled states,
+- applying progressive disclosure to keep complex flows manageable,
+- maintaining visual and terminology consistency across screens,
+- testing key user flows and iterating prompts based on identified UX issues,
+- prioritising a focused, portfolio-ready MVP story from a broader prototype.
+
+AI supported rapid prototyping and iteration, while final interface decisions, evaluation and prioritisation remained human-led.
 
 ## Prototype status
 
-Odetchnij Teraz is an evolving UX/UI concept and interactive prototype created as a portfolio project. The core flows are designed and documented, while selected secondary features remain exploratory and may be refined in future iterations.
+Odetchnij Teraz is an evolving UX/UI concept and interactive prototype created for an academic team project and developed further as a portfolio case study. The core flows are designed and documented, while selected secondary features remain exploratory and may be refined in future iterations.
 
-The prototype is ready to demonstrate product thinking, UX writing, interface decisions and AI-assisted prototyping. It should not be treated as a production-ready medical or therapeutic application.
+The prototype demonstrates collaborative product work, interface design, UX writing, usability evaluation and AI-assisted prototyping. It should not be treated as a production-ready medical or therapeutic application.
 
 ## Case study
 
